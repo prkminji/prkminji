@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I'm Park Min-ji!
+
 <!--
 **prkminji/prkminji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
